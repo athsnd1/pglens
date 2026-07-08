@@ -1,0 +1,105 @@
+.pglens-nav {
+  padding: 0.75em;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+  padding-bottom: 1.5em;
+  padding-top: 1.5em;
+}
+
+.logo {
+  color: white;
+  font-family: var("Google Sans Code", "Segoe UI", Tahoma, Geneva, Verdana, sans-serif);
+  font-weight: 600;
+}
+
+.logo-blue {
+  color: rgb(21, 174, 221);
+}
+
+.movie-search-section {
+  margin-top: 3em;
+  margin-left: 0.75em;
+  width: 100%;
+  color: white;
+}
+
+.movie-search-header {
+  display: flex;
+  align-items: center;
+  gap: 0.25em;
+  color: rgb(21, 174, 221);
+}
+
+.input-form {
+  display: flex;
+  flex-direction: column;
+  gap: 1em;
+  margin-bottom: 2em;
+}
+
+.input-button {
+  margin-top: 1em;
+  display: flex;
+  flex-direction: column;
+  gap: 0.5em;
+  width: 100%;
+}
+
+.input-button input {
+  width: 93%;
+  height: 48px;
+  padding: 0.5em 0.75em;
+  border-radius: 4px;
+  border: 1px solid lightsteelblue;
+  outline: none;
+  margin-top: -0.5em;
+  transition: border-color 0.3s ease;
+}
+
+.input-button input:focus {
+  border-color: rgb(21, 174, 221);
+}
+
+.search-movie-btn {
+  width: 93%;
+  height: 40px;
+  font-size: 16px;
+  font-weight: 600;
+  border: none;
+  color: white;
+  background-color: rgb(21, 174, 221);
+  border-radius: 4px;
+  padding: 0.5em 0.75em;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+.search-movie-btn:hover {
+  opacity: 0.8;
+}
+
+.series-episode-div {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5em;
+  height: 500px;
+  width: 100%;
+  overflow-y: auto;
+  padding-right: 1.5em;
+}
+
+.footer {
+  color: white;
+  margin-top: 3em;
+  margin-left: 0.75em;
+  padding-bottom: 3em;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.25em;
+  letter-spacing: -0.5px;
+}
+
+.twitter-username {
+  margin-left: 0.25em;
+  color: skyblue;
+  text-decoration: underline;
+}/*# sourceMappingURL=App.css.map */

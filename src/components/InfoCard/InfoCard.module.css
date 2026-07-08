@@ -1,0 +1,37 @@
+.info_container {
+  width: 97%;
+  padding: 1em;
+  border-radius: 4px;
+  background-color: white;
+  color: rgba(1, 10, 56, 0.9);
+  font-size: 13px;
+  font-weight: 400;
+  display: flex;
+  flex-direction: column;
+  gap: 0.75em;
+}
+.info_container .info_top {
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+.info_container .info_top .show_name {
+  font-size: 15px;
+  font-weight: 500;
+}
+.info_container .info_top .rating {
+  font-size: 12px;
+  background-color: rgb(220, 252, 231);
+  color: rgb(22, 163, 74);
+  padding: 0.25em 0.75em;
+  border-radius: 4px;
+  box-shadow: 1px 1px 1px rgba(0, 0, 0, 0.1);
+}
+.info_container .summary {
+  font-size: 13px;
+  color: rgba(1, 10, 56, 0.9);
+}
+.info_container .summary .ai {
+  font-weight: 500;
+}/*# sourceMappingURL=InfoCard.module.css.map */

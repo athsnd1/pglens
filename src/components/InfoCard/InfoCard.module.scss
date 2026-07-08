@@ -1,0 +1,98 @@
+@use "../../styles/variables";
+
+.info_container{
+    width:97%;
+    padding: 1em;
+    border-radius: 4px;
+    background-color: white;
+    color: rgba(1, 10, 56, 0.9);
+    font-size: 13px;
+    font-weight: 400;
+    display:flex;
+    flex-direction: column;
+    gap: 0.75em;
+    align-self: center;
+    margin-left: 1.5em;
+    height: max-content;
+
+    .info_top{
+        width: 100%;
+        display:flex;
+        align-items: center;
+        justify-content: space-between;
+
+        .show_name{
+            font-size: 15px;
+            font-weight: 500;
+        }
+
+        .rating{
+            font-size: 12px;
+            background-color: variables.$g-bg;
+            color: variables.$rating-g;
+            padding: 0.25em 0.75em;
+            border-radius: 4px;
+            box-shadow: 1px 1px 1px rgba(0,0,0,0.1);
+
+            &[data-rating="TV-Y"]{
+                color: variables.$rating-tvy;
+                background-color: variables.$tvy-bg;
+            }
+
+            &[data-rating="TV-Y7"], &[data-rating="TV-Y7-FV"]{
+                color: variables.$rating-tvy7;
+                background-color: variables.$tvy7-bg;
+            }
+
+            &[data-rating="G"], &[data-rating="TV-G"]{
+                color: variables.$rating-g;
+                background-color: variables.$g-bg;
+            }
+
+            &[data-rating="PG"], &[data-rating="TV-PG"]{
+                color: variables.$rating-pg;
+                background-color: variables.$pg-bg;
+            }
+
+            &[data-rating="PG-13"], &[data-rating="TV-14"]{
+                color: variables.$rating-pg13;
+                background-color: variables.$pg13-bg;
+            }
+
+            &[data-rating="R"]{
+                color: variables.$rating-r;
+                background-color: variables.$r-bg;
+            }
+
+            &[data-rating="TV-MA"]{
+                color: variables.$rating-tvma;
+                background-color: variables.$tvma-bg;
+            }
+
+            &[data-rating="NC-17"]{
+                color: variables.$rating-nc17;
+                background-color: variables.$nc17-bg;
+            }
+        }
+    }
+
+    .summary{
+        font-size: 13px;
+        color: rgba(1, 10, 56, 0.9);
+        margin-top: 1em;
+
+        .ai{
+            font-weight: 500;
+        }
+
+        .summary_text{
+            font-size: 13px;
+        }
+    }
+}
+
+@media (max-width:468px){
+    .info_container{
+        margin-left: 1.5em;
+    }
+}

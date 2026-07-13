@@ -3,7 +3,7 @@ import { GoogleGenAI } from "@google/genai";
 import Groq from 'groq-sdk';
 import "./styles/App.scss";
 import { PiTelevision } from "react-icons/pi";
-import { useEffect, useState } from "react";
+import { useEffect, useState, useReducer } from "react";
 import InfoCard from "./components/InfoCard/InfoCard.jsx";
 import ResultsList from "./components/ResultsList/ResultsList.jsx";
 import toast from "react-hot-toast";
@@ -104,7 +104,7 @@ export default function App() {
       setAiSummary(aiResponse.text);
       console.log(aiResponse.text);
 
-      toast.dismiss(toastId);
+      toast.success("ai insights successfully generated!", {id: toastId});
     
     }catch(error){
       console.warn(error.message);
@@ -115,7 +115,7 @@ export default function App() {
 
       const gemToast = toast.loading("trying another model...");
         
-      if(error.status === "RESOURCE_EXHAUSTED" || error.message.includes("quota")){
+      if(error.status === "RESOURCE_EXHAUSTED" || error.status === "UNAVAILABLE" || error.message.includes("quota")){
       
         setAiLoading(true);
           
@@ -147,7 +147,7 @@ export default function App() {
 
         toast.dismiss(toastId);
 
-        toast.success("ai insights successfully generated!", {id: gemToast})
+        toast.success("ai insights successfully generated!", {id: gemToast});
   
         }catch(error){
           console.error(error);
